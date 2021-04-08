@@ -28,6 +28,8 @@ Reflects changes since the changes made in response to the last round of comment
 * FTP_ITC_EXT.1. Specific selections for certificate-based authentication.
 * FCS_IPSEC_EXT. Updated to conform to vpnclient. 
 
+***Appendixes***
+
 * Now has an Extended Component Definition Appendix.
 * Implicitly satisfied requirements appendix
 * There will probably be a "Rules" Appendix.
