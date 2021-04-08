@@ -22,8 +22,15 @@ Reflects changes since the changes made in response to the last round of comment
 * FDP_VMS_EXT.1 VM Separation. VM-to-VM data transfer must be configurable. No longer an attestation requirement. Explain how data transfer is prevented outside of the mechanism in 1.1. Test the ability to enable/disable the mechanisms.
 * FDP_VNC_EXT.1 Virtual Networking. No more attestation. TSS clarified.
 * FMT_MSA_EXT.1 Default Data Sharing Configuration. No sharing by default. Tight with FDP_VMS_EXT.
-* FPT_TUD_EXT.1 Clarification of when to include X509 requirements. For automation.
-* FPT_VDP_EXT.1. Virtual Device Parameters. No more attestation. 
-*    TSS: Describe expected behavior. 
-*    Tests: Call with an out of range value. Make sure it's caught.
+* FPT_TUD_EXT.1 Clarification of when to include X509 requirements. For automation. Tightened up.
+* FPT_VDP_EXT.1. Virtual Device Parameters. No more attestation. TSS: Describe expected behavior. Tests: Call with an out of range value. Make sure it's caught.
+* FPT_VIV_EXT.1. VMM Isolation from VMs. No more attestation. No tests. TSS only.
+* FTP_ITC_EXT.1. Specific selections for certificate-based authentication.
+* FCS_IPSEC_EXT. Updated to conform to vpnclient. 
+
+* Now has an Extended Component Definition Appendix.
+* Implicitly satisfied requirements appendix
+* There will probably be a "Rules" Appendix.
+
+
 
