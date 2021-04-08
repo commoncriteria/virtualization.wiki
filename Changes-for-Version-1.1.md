@@ -1,5 +1,7 @@
 **Changes for Version 1.1**
 
+Reflects changes since the changes made in response to the last round of comments in December.
+
 ***Front Matter***
 
 * Sec 1.3.4. Vendor Attestation removed
@@ -12,4 +14,16 @@
 
 * Audit table presentation
 * FAU_GEN.1. Changes reflect the new audit table structure and appendix structure.
-** And also
+* FAU_GEN.1. Presentation of audit events from Functional Packages.
+* FCS_CKM.1. Key generation. Allows FFC key generation schemes to align with something. VPN?
+* FCS_CKM.2. Key establishment. Added DH Group 14. Clarified RSA. Removed 800-56B.
+* FCS_COP.1/UDE. Added AES-CTR back in as selection. Needed for SSH.
+* FDP_PPR_EXT.1 Physical Platform Resource Controls. App Note clarification what goes in the assignments.
+* FDP_VMS_EXT.1 VM Separation. VM-to-VM data transfer must be configurable. No longer an attestation requirement. Explain how data transfer is prevented outside of the mechanism in 1.1. Test the ability to enable/disable the mechanisms.
+* FDP_VNC_EXT.1 Virtual Networking. No more attestation. TSS clarified.
+* FMT_MSA_EXT.1 Default Data Sharing Configuration. No sharing by default. Tight with FDP_VMS_EXT.
+* FPT_TUD_EXT.1 Clarification of when to include X509 requirements. For automation.
+* FPT_VDP_EXT.1. Virtual Device Parameters. No more attestation. 
+*    TSS: Describe expected behavior. 
+*    Tests: Call with an out of range value. Make sure it's caught.
+
