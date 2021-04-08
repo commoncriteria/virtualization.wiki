@@ -34,5 +34,12 @@ Reflects changes since the changes made in response to the last round of comment
 * Implicitly satisfied requirements appendix
 * There will probably be a "Rules" Appendix.
 
+***Server Virtualization Module***
 
+* Audit event for FMT_MOF_EXT.1 requires report of attempts to invoke management functions. Identity of actor. Success or failure.
+
+***Client Virtualization Module***
+* Same
+
+ 
 
