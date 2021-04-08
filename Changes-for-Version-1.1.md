@@ -1,4 +1,4 @@
-*Changes for Version 1.1*
+**Changes for Version 1.1**
 
 
 * Sec 1.3.4. Vendor Attestation removed
