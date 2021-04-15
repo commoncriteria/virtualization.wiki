@@ -13,21 +13,20 @@ Reflects changes since the changes made in response to the last round of comment
 ***Security Functional Requirements***
 
 * Audit table presentation
-* FAU_GEN.1. Changes reflect the new audit table structure and appendix structure.
-* FAU_GEN.1. Presentation of audit events from Functional Packages.
-* FCS_CKM.1. Key generation. Allows FFC key generation schemes to align with something. 
-* FCS_CKM.2. Key establishment. Added DH Group 14. Clarified RSA. Removed 800-56B.
-* FCS_COP.1/UDE. Added AES-CTR back in as selection. Needed for SSH.
-* FDP_PPR_EXT.1 Physical Platform Resource Controls. App Note clarification what goes in the assignments.
-
-* FDP_RIP_EXT.2 Need to discuss changes. 
-
-A Guest VM is created.  The evaluator should allocate a new disk of size Y and prefill it with non-zero data.  Without attaching this disk to the guest VM, this disk should be destroyed and returned back to the hypervisor's allocation pool.  The evaluator should then allocate a new disk of size X << Y and associate it with the Guest VM attached as read-only.  Without partitioning or formatting the disk, the evaluator (as a privileged guest VM user) will directly dump the device of the second disk and determine whether the bits have been set to all zero or not.
+* X FAU_GEN.1. Changes reflect the new audit table structure and appendix structure.
+* X FAU_GEN.1. Presentation of audit events from Functional Packages.
+* X FCS_CKM.1. Key generation. Allows FFC key generation schemes to align with something. 
+* X FCS_CKM.2. Key establishment. Added DH Group 14. Clarified RSA. Removed 800-56B.
+* X FCS_COP.1/UDE. Added AES-CTR back in as selection. Needed for SSH.
+* X FDP_PPR_EXT.1 Physical Platform Resource Controls. App Note clarification what goes in the assignments.
+* X FDP_RIP_EXT.2 Edited as discussed on 4/15 call.  
 
 * FDP_VMS_EXT.1 VM Separation. VM-to-VM data transfer must be configurable. No longer an attestation requirement. Explain how data transfer is prevented outside of the mechanism in 1.1. Test the ability to enable/disable the mechanisms. Merged with MSA.
 * FDP_VNC_EXT.1 Virtual Networking. No more attestation. TSS clarified.
 * FIA_AFL_EXT.1 This does not catch multiple login failures using certs. Do we want this?
-* FPT_DVD_EXT.1 Is this clear? 
+
+* O FPT_DVD_EXT.1 Added PCI Bus to kinds of interfaces to test.
+
 * FPT_HCL_EXT.1 No end of trouble with this one.
 * FMT_MSA_EXT.1 Default Data Sharing Configuration. No sharing by default. Tight with FDP_VMS_EXT. - REMOVED comb w/ VMS
 * FPT_TUD_EXT.1 Clarification of when to include X509 requirements. For automation. Tightened up.
