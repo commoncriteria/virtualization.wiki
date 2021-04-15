@@ -21,6 +21,9 @@ Reflects changes since the changes made in response to the last round of comment
 * FDP_PPR_EXT.1 Physical Platform Resource Controls. App Note clarification what goes in the assignments.
 
 * FDP_RIP_EXT.2 Need to discuss changes. 
+
+A Guest VM is created.  The evaluator should allocate a new disk of size Y and prefill it with non-zero data.  Without attaching this disk to the guest VM, this disk should be destroyed and returned back to the hypervisor's allocation pool.  The evaluator should then allocate a new disk of size X << Y and associate it with the Guest VM attached as read-only.  Without partitioning or formatting the disk, the evaluator (as a privileged guest VM user) will directly dump the device of the second disk and determine whether the bits have been set to all zero or not.
+
 * FDP_VMS_EXT.1 VM Separation. VM-to-VM data transfer must be configurable. No longer an attestation requirement. Explain how data transfer is prevented outside of the mechanism in 1.1. Test the ability to enable/disable the mechanisms. Merged with MSA.
 * FDP_VNC_EXT.1 Virtual Networking. No more attestation. TSS clarified.
 * FIA_AFL_EXT.1 This does not catch multiple login failures using certs. Do we want this?
