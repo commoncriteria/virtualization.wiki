@@ -29,8 +29,7 @@ Reflects changes since the changes made in response to the last round of comment
 
 * FPT_HCL_EXT.1 No end of trouble with this one.
 * FMT_MSA_EXT.1 Default Data Sharing Configuration. No sharing by default. Tight with FDP_VMS_EXT. - REMOVED comb w/ VMS
-* FMT_SMO_EXT.1 Update AppNote and tests to cover the case of VMs being transmitted over management networks (either for backup, live migration, or deployment). Because VMs may contain user data, and because they are probably not separated logically or physically from networks that carry other VMs. So, VMs should be encrypted when transferred over a management network.
-
+* FMT_SMO_EXT.1 Two things: Definitions of logical network seems wrong. Update AppNote and tests to cover the case of VMs being transmitted over management networks (either for backup, live migration, or deployment). Because VMs may contain user data, and because they are probably not separated logically or physically from networks that carry other VMs. So, VMs should be encrypted when transferred over a management network.
 * FPT_TUD_EXT.1 Clarification of when to include X509 requirements. For automation. Tightened up.
 * FPT_VDP_EXT.1. Virtual Device Parameters. No more attestation. TSS: Describe expected behavior. Tests: Call with an out of range value. Make sure it's caught.
 * FPT_VIV_EXT.1. VMM Isolation from VMs. No more attestation. No tests. TSS only.
