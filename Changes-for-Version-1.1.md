@@ -28,7 +28,7 @@ Reflects changes since the changes made in response to the last round of comment
 * O FPT_DVD_EXT.1 Added PCI Bus to kinds of interfaces to test.
 
 * FPT_HCL_EXT.1 No end of trouble with this one.
-* FMT_MSA_EXT.1 Default Data Sharing Configuration. No sharing by default. Tight with FDP_VMS_EXT. - REMOVED comb w/ VMS
+* X FMT_MSA_EXT.1 Default Data Sharing Configuration. No sharing by default. Tight with FDP_VMS_EXT. - REMOVED comb w/ VMS
 * FMT_SMO_EXT.1 Modified definition of logical network. Clarified AppNote to include VMs being transmitted over management networks (either for backup, live migration, or deployment). Should there be a separate requirement for
 them to be separately encrypted using domain-unique keys?
 * FPT_TUD_EXT.1 Clarification of when to include X509 requirements. For automation. Tightened up.
